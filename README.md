@@ -6,11 +6,10 @@ The projects share a stack on purpose: FastAPI, Jinja templates, plain CSS and S
 
 | Folder | What it is | Stack |
 | --- | --- | --- |
-| [`TASK-1`](TASK-1/README.md) | Customer support agent for a fictional outdoor store, with tickets and human handoff | FastAPI, SQLite, OpenRouter |
-| [`TASK-2`](TASK-2/README.md) | Alder hiring page, first pass at the application flow | FastAPI, SQLite |
-| [`TASK-4`](TASK-4/README.md) | Alder hiring page, finished build with admin, notifications and analytics | FastAPI, SQLite |
-| [`TASK-5`](TASK-5/README.md) | Grounded question answering over a Livemint archive, with citations and abstention | FastAPI, SQLite, FastEmbed |
-| [`TASK 2/Task_2.ipynb`](TASK%202/Task_2.ipynb) | Stock news lookup notebook: fetch, dedupe, sentiment and summary | Python notebook |
+| [`TASK-1`](TASK-1/README.md) | Task 1: Customer support agent with ticketing | FastAPI, SQLite, OpenRouter |
+| [`TASK 2/Task_2.ipynb`](TASK%202/Task_2.ipynb) | Task 2: Stock news lookup automation | Python notebook |
+| [`TASK-4`](TASK-4/README.md) | Task 4: Hiring landing page with an interest form | FastAPI, SQLite |
+| [`TASK-5`](TASK-5/README.md) | Task 5: Grounded chatbot on Indian financial news | FastAPI, SQLite, FastEmbed |
 
 `TASK-1` is a git submodule, so clone the whole set with:
 
@@ -49,23 +48,7 @@ The queue is the same SQLite data the chat writes, so there is no sync step.
 
 ![Mobile chat](TASK-1/docs/chat-mobile.png)
 
-## TASK-2: Alder hiring page, first pass
-
-The first version of the hiring page for the AI Native Innovator role at Alder, a fictional AI studio.
-It covers the pitch, the role, the application form, a resume upload, SQLite storage and an admin list with CSV export.
-
-| Landing page | Admin list |
-| --- | --- |
-| ![Alder landing page, first pass](TASK-2/docs/hero-desktop.png) | ![Alder admin list, first pass](TASK-2/docs/admin-desktop.png) |
-
-This build was kept as the design reference.
-`TASK-4` is the same design taken through the reliability, notification and analytics work, so treat `TASK-2` as the first pass rather than a separate product.
-
-| Application form | Mobile |
-| --- | --- |
-| ![Alder application form](TASK-2/docs/section-apply.png) | ![Alder mobile landing page](TASK-2/docs/hero-mobile.png) |
-
-## TASK-4: Alder hiring page
+## TASK-4: Hiring landing page
 
 The finished hiring page and application flow.
 It explains the role in detail, collects applications with a resume upload, and gives the hiring team an admin view, CSV export, email notifications, a Slack alert and a first-party funnel.
@@ -139,12 +122,23 @@ The evaluation script asks questions the archive should refuse and questions bui
 
 ![Mobile desk](TASK-5/docs/desk-mobile.png)
 
-## TASK 2: Stock news notebook
+## TASK 2: Stock news lookup automation
 
-A single notebook that automates stock news research.
-It fetches recent stories from several feeds with `feedparser`, cleans the HTML, removes duplicates by title and link, scores sentiment with TextBlob and writes an optional AI summary with Gemini.
+A notebook that answers one question: what is happening with this stock right now?
+Type a name or ticker in the single input box, for example "TCS", "Tata Consultancy Services" or "TCS.NS", and it returns the latest news for that company in one place.
+
+How it works:
+
+- `resolve_ticker` asks Yahoo Finance search for the symbol, so a name, a short name and an exchange suffix all resolve to the same company.
+- News comes from two sources, the Yahoo Finance headline RSS feed and Google News RSS scoped to India.
+- Headlines and summaries are cleaned with BeautifulSoup, and duplicate stories are removed with a Jaccard similarity check on the headlines.
+- Results are sorted newest first and show headline, source, publish time, link and a short summary.
+- Each article gets a TextBlob sentiment tag: positive, negative or neutral.
+- An optional Gemini summary explains what is going on across all the articles.
+- Unknown tickers and empty feeds produce a clear message instead of an exception.
+
 It is a notebook rather than a web app, so it has no screenshot.
-Open `TASK 2/Task_2.ipynb` in Jupyter or Colab and run the cells in order.
+Open `TASK 2/Task_2.ipynb` in Jupyter or Colab, add a Gemini key if you want the summary, and run the cells in order.
 
 ## Running a project
 
@@ -153,4 +147,4 @@ As a rule, every app is a FastAPI project with a local virtualenv and SQLite sto
 
 The apps are demos, not production deployments.
 Resumes and article text stay out of git, and the demo credentials in the READMEs should be changed before any public use.
-`TASK-2` and `TASK-4` assume one app instance because SQLite and local resume storage are single-writer; the README explains the Postgres and object-storage migration path.
+`TASK-4` assumes one app instance because SQLite and local resume storage are single-writer; its README explains the Postgres and object-storage migration path.

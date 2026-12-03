@@ -59,9 +59,6 @@ cp .env.example .env
 Open http://localhost:8022.
 The admin is at http://localhost:8022/admin with the credentials from `.env`.
 
-If the folder is `TASK-2` in your copy, the commands are identical.
-The project was moved from `TASK-2` to `TASK-4` by the local task runner during the build.
-
 ## Configuration
 
 Copy `.env.example` to `.env`.
