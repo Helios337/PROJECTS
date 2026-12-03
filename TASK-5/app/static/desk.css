@@ -386,7 +386,7 @@ textarea {
     border-top: 1px solid rgba(28, 20, 14, 0.12);
   }
   .dispatch.user { margin-left: 0; }
-  .composer { grid-template-columns: 1fr; }
+  .composer { grid-template-columns: 1fr; position: static; }
   h1 { font-size: 3.3rem; }
 }
 
