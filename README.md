@@ -8,10 +8,11 @@ The projects share a stack on purpose: FastAPI, Jinja templates, plain CSS and S
 | --- | --- | --- |
 | [`TASK-1`](TASK-1/README.md) | Task 1: Customer support agent with ticketing | FastAPI, SQLite, OpenRouter |
 | [`TASK 2/Task_2.ipynb`](TASK%202/Task_2.ipynb) | Task 2: Stock news lookup automation | Python notebook |
+| [`TASK-3`](TASK-3/README.md) | Task 3: Motion design for an avatar voiceover video | Python, Pillow, ffmpeg |
 | [`TASK-4`](TASK-4/README.md) | Task 4: Hiring landing page with an interest form | FastAPI, SQLite |
 | [`TASK-5`](TASK-5/README.md) | Task 5: Grounded chatbot on Indian financial news | FastAPI, SQLite, FastEmbed |
 
-`TASK-1` is a git submodule, so clone the whole set with:
+`TASK-1` and `TASK-3` are git submodules, so clone the whole set with:
 
 ```bash
 git clone --recurse-submodules https://github.com/Helios337/PROJECTS.git
@@ -139,6 +140,37 @@ How it works:
 
 It is a notebook rather than a web app, so it has no screenshot.
 Open `TASK 2/Task_2.ipynb` in Jupyter or Colab, add a Gemini key if you want the summary, and run the cells in order.
+
+## TASK-3: Motion design for an avatar voiceover video
+
+An avatar explainer turned into a finished short-form video, "India's Banking Comeback".
+The source square talking-head clip is kept exactly as delivered, including its audio and runtime.
+The work adds a cinematic backdrop, timed captions, keyword cards, large metric callouts and a progress bar, exported in both 16:9 and 9:16.
+
+| 16:9 render | 9:16 render |
+| --- | --- |
+| ![16:9 motion design frame](TASK-3/work/verify/avatar-explainer-16x9-18.jpg) | ![9:16 motion design frame](TASK-3/work/verify/avatar-explainer-9x16-38.jpg) |
+
+What each render contains:
+
+- A graded, blurred copy of the avatar fills the frame, so the square source fits wide and vertical output without black bars.
+- The sharp avatar sits in a framed inset with a thin lime border.
+- A title block opens the video, then segment cards such as `CREDIT DEMAND ↑` and `THE TWIST` follow the script.
+- Caption boxes stay in a safe area and change in time with the voiceover.
+- Large lime metrics highlight the key statistics: `2.8%`, `15%`, `PROFITS ↑ RISK ↓`.
+- A lime progress bar runs along the bottom edge.
+
+The pipeline is two ffmpeg passes driven by one Python file.
+`render()` builds the blurred background and avatar inset, `make_overlay_frame()` draws one RGBA overlay frame per second with Pillow, and ffmpeg composites the overlay over the base while passing the original audio through.
+All copy and timing live in `work/timeline.json`, so the next video is a timeline edit, not a code change.
+A unit test checks segment ordering, non-empty text and coverage to the end of the source, and `ffprobe` confirms both exports are 1080p H.264 with AAC audio at the same 76.096 second duration as the source.
+
+| 16:9 late frame | 9:16 late frame |
+| --- | --- |
+| ![16:9 end card frame](TASK-3/work/verify/avatar-explainer-16x9-58.jpg) | ![9:16 end card frame](TASK-3/work/verify/avatar-explainer-9x16-74.jpg) |
+
+Outputs are `outputs/avatar-explainer-16x9.mp4` (1920x1080) and `outputs/avatar-explainer-9x16.mp4` (1080x1920).
+The renderer currently needs macOS because the font path is hardcoded, and the overlay is rasterized at 1 fps, so cards step rather than animate.
 
 ## Running a project
 

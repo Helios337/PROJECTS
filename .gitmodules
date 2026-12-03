@@ -1,3 +1,6 @@
 [submodule "TASK-1"]
 	path = TASK-1
 	url = https://github.com/Helios337/TASK-1.git
+[submodule "TASK-3"]
+	path = TASK-3
+	url = https://github.com/Helios337/task-3-motion-design-for-an.git
