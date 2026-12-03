@@ -14,7 +14,7 @@ Each folder is a self-contained app with its own README, tests and screenshots.
 `TASK-1` is a git submodule, so clone the whole set with:
 
 ```bash
-git clone --recurse-submodules https://github.com/Helios337/SuperTradingProject.git
+git clone --recurse-submodules https://github.com/Helios337/PROJECTS.git
 ```
 
 ## Screenshots
