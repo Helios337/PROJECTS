@@ -1,0 +1,42 @@
+- generic [ref=f4e1]:
+  - banner [ref=f4e2]:
+    - link "L Lumen" [ref=f4e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f4e4]: L
+      - text: Lumen
+    - navigation [ref=f4e5]:
+      - button "Sign out" [ref=f4e7] [cursor=pointer]
+      - link "Agent desk" [ref=f4e8] [cursor=pointer]:
+        - /url: /admin
+  - main [ref=f4e9]:
+    - generic [ref=f4e10]:
+      - generic [ref=f4e11]:
+        - generic [ref=f4e12]:
+          - generic [aria-hidden] [ref=f4e13]: A
+          - generic [ref=f4e14]:
+            - heading "Ava" [level=1] [ref=f4e15]
+            - paragraph [ref=f4e16]: Lumen support, replies instantly
+          - button "Read replies aloud" [ref=f4e18] [cursor=pointer]
+        - generic [ref=f4e23]: Hi Demo Customer, I'm Ava. I can track orders, sort out returns and refunds, and get a ticket moving. What do you need today?
+        - generic [ref=f4e26]:
+          - button "Speak instead of typing" [ref=f4e27] [cursor=pointer]
+          - textbox "Message Lumen support..." [active] [ref=f4e31]
+          - button "Send" [ref=f4e32] [cursor=pointer]
+        - paragraph [ref=f4e33]: Ava is an AI assistant. Ask for a human at any time and a specialist will take over.
+      - complementary [ref=f4e34]:
+        - generic [ref=f4e35]:
+          - generic [ref=f4e36]:
+            - heading "Your tickets" [level=2] [ref=f4e37]
+            - generic [ref=f4e38]: "2"
+          - list [ref=f4e39]:
+            - listitem [ref=f4e40]:
+              - generic [ref=f4e41]: TKT-1001
+              - generic [ref=f4e42]: Where is order LMN-10428?
+              - generic [ref=f4e43]: In Progress
+            - listitem [ref=f4e44]:
+              - generic [ref=f4e45]: TKT-1002
+              - generic [ref=f4e46]: Refund for scuffed boots, order LMN-10391
+              - generic [ref=f4e47]: Escalated
+        - generic [ref=f4e48]:
+          - heading "Need a person?" [level=2] [ref=f4e49]
+          - paragraph [ref=f4e50]: Say "I want to talk to a human" and Ava hands the full context to a specialist. No repeating yourself.

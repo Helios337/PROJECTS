@@ -1,0 +1,44 @@
+- generic [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - link "L Lumen support" [ref=f1e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f1e4]: L
+      - text: Lumen
+      - generic [ref=f1e5]: support
+    - navigation [ref=f1e6]:
+      - generic [ref=f1e7]: demo@lumen.shop
+      - button "Sign out" [ref=f1e9] [cursor=pointer]
+      - link "Agent desk" [ref=f1e10] [cursor=pointer]:
+        - /url: /admin
+  - main [ref=f1e11]:
+    - generic [ref=f1e12]:
+      - generic [ref=f1e13]:
+        - generic [ref=f1e14]:
+          - generic [aria-hidden] [ref=f1e15]: A
+          - generic [ref=f1e16]:
+            - heading "Ava" [level=1] [ref=f1e17]
+            - paragraph [ref=f1e18]: Lumen support, replies instantly
+          - button "Read replies aloud" [ref=f1e20] [cursor=pointer]
+        - generic [ref=f1e25]: Hi Demo Customer, I'm Ava. I can track orders, sort out returns and refunds, and get a ticket moving. What do you need today?
+        - generic [ref=f1e28]:
+          - button "Speak instead of typing" [ref=f1e29] [cursor=pointer]
+          - textbox "Message Lumen support..." [active] [ref=f1e33]
+          - button "Send" [ref=f1e34] [cursor=pointer]
+        - paragraph [ref=f1e35]: Ava is an AI assistant. Ask for a human at any time and a specialist will take over.
+      - complementary [ref=f1e36]:
+        - generic [ref=f1e37]:
+          - generic [ref=f1e38]:
+            - heading "Your tickets" [level=2] [ref=f1e39]
+            - generic [ref=f1e40]: "2"
+          - list [ref=f1e41]:
+            - listitem [ref=f1e42]:
+              - generic [ref=f1e43]: TKT-1001
+              - generic [ref=f1e44]: Where is order LMN-10428?
+              - generic [ref=f1e45]: In Progress
+            - listitem [ref=f1e46]:
+              - generic [ref=f1e47]: TKT-1002
+              - generic [ref=f1e48]: Refund for scuffed boots, order LMN-10391
+              - generic [ref=f1e49]: Escalated
+        - generic [ref=f1e50]:
+          - heading "Need a person?" [level=2] [ref=f1e51]
+          - paragraph [ref=f1e52]: Say "I want to talk to a human" and Ava hands the full context to a specialist. No repeating yourself.

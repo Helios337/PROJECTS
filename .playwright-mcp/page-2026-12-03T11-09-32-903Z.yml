@@ -1,0 +1,77 @@
+- generic [active] [ref=f6e1]:
+  - banner [ref=f6e2]:
+    - link "L Lumen support" [ref=f6e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f6e4]: L
+      - text: Lumen
+      - generic [ref=f6e5]: support
+    - navigation [ref=f6e6]:
+      - link "Agent desk" [ref=f6e7] [cursor=pointer]:
+        - /url: /admin
+  - main [ref=f6e8]:
+    - generic [ref=f6e9]:
+      - generic [ref=f6e10]:
+        - paragraph [ref=f6e11]: Agent desk
+        - heading "Support queue" [level=1] [ref=f6e12]
+      - generic [ref=f6e13]:
+        - generic [ref=f6e14]:
+          - generic [ref=f6e15]: Open
+          - strong [ref=f6e16]: "1"
+        - generic [ref=f6e17]:
+          - generic [ref=f6e18]: Escalated
+          - strong [ref=f6e19]: "1"
+        - generic [ref=f6e20]:
+          - generic [ref=f6e21]: Resolved
+          - strong [ref=f6e22]: "0"
+        - generic [ref=f6e23]:
+          - generic [ref=f6e24]: Total
+          - strong [ref=f6e25]: "2"
+    - generic [ref=f6e26]:
+      - searchbox "Search ticket, email or title" [ref=f6e27]
+      - combobox [ref=f6e28]:
+        - option "Any status" [selected]
+        - option "Open"
+        - option "In Progress"
+        - option "Waiting On Customer"
+        - option "Escalated"
+        - option "Resolved"
+        - option "Closed"
+      - combobox [ref=f6e29]:
+        - option "Any category" [selected]
+        - option "Order Status"
+        - option "Refund"
+        - option "Account Access"
+        - option "Damaged Item"
+        - option "Billing"
+        - option "Other"
+      - button "Filter" [ref=f6e30] [cursor=pointer]
+    - table [ref=f6e33]:
+      - rowgroup [ref=f6e34]:
+        - row [ref=f6e35]:
+          - columnheader "Ticket" [ref=f6e36]
+          - columnheader "Customer" [ref=f6e37]
+          - columnheader "Category" [ref=f6e38]
+          - columnheader "Priority" [ref=f6e39]
+          - columnheader "Status" [ref=f6e40]
+          - columnheader "Updated" [ref=f6e41]
+      - rowgroup [ref=f6e42]:
+        - row [ref=f6e43]:
+          - cell "TKT-1002 Refund for scuffed boots, order LMN-10391" [ref=f6e44]:
+            - link "TKT-1002" [ref=f6e45] [cursor=pointer]:
+              - /url: /admin/tickets/TKT-1002
+            - generic [ref=f6e46]: Refund for scuffed boots, order LMN-10391
+          - cell "demo@lumen.shop" [ref=f6e47]
+          - cell "Refund" [ref=f6e48]
+          - cell "High" [ref=f6e49]
+          - cell "Escalated" [ref=f6e50]
+          - cell "2026-12-01 17:02 UTC" [ref=f6e52]
+        - row [ref=f6e53]:
+          - cell "TKT-1001 Where is order LMN-10428?" [ref=f6e54]:
+            - link "TKT-1001" [ref=f6e55] [cursor=pointer]:
+              - /url: /admin/tickets/TKT-1001
+            - generic [ref=f6e56]: Where is order LMN-10428?
+          - cell "demo@lumen.shop" [ref=f6e57]
+          - cell "Order Status" [ref=f6e58]
+          - cell "Normal" [ref=f6e59]
+          - cell "In Progress" [ref=f6e60]
+          - cell "2026-12-02 09:20 UTC" [ref=f6e62]

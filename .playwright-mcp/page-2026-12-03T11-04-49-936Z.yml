@@ -1,0 +1,31 @@
+- generic [ref=e1]:
+  - banner [ref=e2]:
+    - link "L Lumen support" [ref=e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e4]: L
+      - text: Lumen
+      - generic [ref=e5]: support
+    - navigation [ref=e6]:
+      - link "Agent desk" [ref=e7] [cursor=pointer]:
+        - /url: /admin
+  - main [ref=e8]:
+    - generic [ref=e10]:
+      - generic [ref=e11]: L
+      - heading "Talk to Lumen support" [level=1] [ref=e12]
+      - paragraph [ref=e13]: Trail apparel and boots, built to last. Tell us who you are and Ava will pick it up from there.
+      - generic [ref=e14]:
+        - generic [ref=e15]:
+          - generic [ref=e16]: Email
+          - textbox "Email" [active] [ref=e17]:
+            - /placeholder: you@example.com
+        - generic [ref=e18]:
+          - generic [ref=e19]:
+            - text: Name
+            - emphasis [ref=e20]: optional
+          - textbox "Name optional" [ref=e21]:
+            - /placeholder: Ada
+        - button "Start chat" [ref=e22] [cursor=pointer]
+      - paragraph [ref=e23]:
+        - text: "Demo account:"
+        - code [ref=e24]: demo@lumen.shop
+        - text: has orders and tickets on file.

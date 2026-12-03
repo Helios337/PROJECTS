@@ -1,0 +1,48 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - link "L Lumen support" [ref=f3e3] [cursor=pointer]:
+      - /url: /
+      - generic [ref=f3e4]: L
+      - text: Lumen
+      - generic [ref=f3e5]: support
+    - navigation [ref=f3e6]:
+      - link "Agent desk" [ref=f3e7] [cursor=pointer]:
+        - /url: /admin
+  - main [ref=f3e8]:
+    - link "← Back to queue" [ref=f3e9] [cursor=pointer]:
+      - /url: /admin
+    - generic [ref=f3e10]:
+      - generic [ref=f3e11]:
+        - paragraph [ref=f3e12]: TKT-1002
+        - heading "Refund for scuffed boots, order LMN-10391" [level=1] [ref=f3e13]
+        - generic [ref=f3e14]:
+          - generic [ref=f3e15]: Escalated
+          - generic [ref=f3e16]: High priority
+          - generic [ref=f3e17]: Refund
+      - generic [ref=f3e18]:
+        - paragraph [ref=f3e19]: CustomerDemo Customerdemo@lumen.shop
+        - paragraph [ref=f3e20]: Opened2026-12-01 16:40 UTC
+        - paragraph [ref=f3e21]: Updated2026-12-01 17:02 UTC
+    - generic [ref=f3e22]:
+      - heading "Handoff summary" [level=2] [ref=f3e23]
+      - paragraph [ref=f3e24]: Customer received scuffed boots (order LMN-10391, $189) and requested a supervisor. Photos were promised but not yet received. Full refund is within policy, but above the $150 approval line, so supervisor sign off is needed.
+      - paragraph [ref=f3e25]: Escalated 2026-12-01 17:02 UTC
+    - generic [ref=f3e26]:
+      - generic [ref=f3e27]:
+        - heading "Description" [level=2] [ref=f3e28]
+        - paragraph [ref=f3e29]: Boots arrived with scuffing on the left toe. Customer wants a full refund and is asking for a supervisor.
+        - heading "Ticket history" [level=2] [ref=f3e30]
+        - list [ref=f3e31]:
+          - listitem [ref=f3e32]:
+            - generic [ref=f3e33]: Created
+            - generic [ref=f3e34]:
+              - paragraph [ref=f3e35]: Ticket opened from chat.
+              - paragraph [ref=f3e36]: agent · 2026-12-03 11:04 UTC
+          - listitem [ref=f3e37]:
+            - generic [ref=f3e38]: Escalated
+            - generic [ref=f3e39]:
+              - paragraph [ref=f3e40]: Customer asked for a supervisor. Handoff summary written.
+              - paragraph [ref=f3e41]: agent · 2026-12-03 11:04 UTC
+      - generic [ref=f3e42]:
+        - heading "Conversation" [level=2] [ref=f3e43]
+        - paragraph [ref=f3e44]: No messages recorded for this customer.
