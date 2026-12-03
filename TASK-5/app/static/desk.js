@@ -111,7 +111,7 @@ function appendUser(question, filters) {
 
 function appendAnswer(payload) {
   const item = document.createElement("li");
-  item.className = "dispatch desk";
+  item.className = "dispatch answer";
   const who = document.createElement("p");
   who.className = "who";
   who.textContent = "The desk";
