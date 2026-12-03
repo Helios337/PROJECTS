@@ -48,12 +48,14 @@ The queue is the same SQLite data the chat writes, so there is no sync step.
 
 ![Mobile chat](TASK-1/docs/chat-mobile.png)
 
-## TASK-4: Hiring landing page
+## TASK-4: Alder hiring page
 
-The finished hiring page and application flow.
+The finished hiring page and application flow for the AI Native Innovator role at Alder, a fictional AI studio.
 It explains the role in detail, collects applications with a resume upload, and gives the hiring team an admin view, CSV export, email notifications, a Slack alert and a first-party funnel.
 
-![Alder landing page](TASK-4/docs/hero-desktop.png)
+| Landing page | Admin list |
+| --- | --- |
+| ![Alder landing page](TASK-4/docs/hero-desktop.png) | ![Alder admin list](TASK-4/docs/admin-desktop.png) |
 
 The page is one long argument for the role:
 
@@ -78,9 +80,7 @@ The admin side is built for a small hiring team:
 - A detail page with the full answer, contact details, resume preview and notification status.
 - CSV export with spreadsheet formula injection escaped.
 
-| Admin list | Application detail |
-| --- | --- |
-| ![Admin list](TASK-4/docs/admin-desktop.png) | ![Application detail](TASK-4/docs/admin-detail.png) |
+![Application detail with the handoff summary and transcript](TASK-4/docs/admin-detail.png)
 
 Reliability was the point of this task, so the submission path is deliberately boring:
 
