@@ -8,7 +8,7 @@ The web apps share the same stack on purpose: FastAPI, Jinja templates, plain CS
 
 | Task | Build | Stack | Run |
 | --- | --- | --- | --- |
-| [`TASK-1`](TASK-1/README.md) | Customer support agent with ticketing | FastAPI, SQLite, OpenRouter | `uvicorn app.main:app` |
+| [`TASK-1`](https://github.com/Helios337/TASK-1) | Customer support agent with ticketing | FastAPI, SQLite, OpenRouter | `uvicorn app.main:app` |
 | [`TASK 2`](TASK%202/Task_2.ipynb) | Stock news lookup automation | Python notebook | Jupyter or Colab |
 | [`TASK-3`](https://github.com/Helios337/task-3-motion-design-for-an) | Motion design for an avatar voiceover video | Python, Pillow, ffmpeg | `python3 work/render.py` |
 | [`TASK-4`](TASK-4/README.md) | Hiring landing page with an interest form | FastAPI, SQLite | `uvicorn app.main:app --port 8022` |
@@ -25,7 +25,7 @@ git clone --recurse-submodules https://github.com/Helios337/PROJECTS.git
 The problem: support teams burn most of their time on the same few requests, and a generic chatbot makes it worse by inventing policy.
 This is a support desk for Lumen Outfitters, a fictional trail apparel store, where the agent answers from the store's real order data and policy handbook and hands over to a human with a written summary when it should.
 
-![Chat with Ava](TASK-1/docs/chat.png)
+![Chat with Ava](docs/task-1/chat.png)
 
 What the agent can do:
 
@@ -49,12 +49,12 @@ How it works:
 
 | Agent desk | Escalated ticket |
 | --- | --- |
-| ![Support queue](TASK-1/docs/admin.png) | ![Escalated ticket with a handoff summary](TASK-1/docs/ticket.png) |
+| ![Support queue](docs/task-1/admin.png) | ![Escalated ticket with a handoff summary](docs/task-1/ticket.png) |
 
 The agent desk filters by status and category, highlights escalated rows, and the ticket detail shows the handoff summary, ticket history and full conversation.
 It reads the same SQLite database the chat writes, so there is no sync step.
 
-![Mobile chat](TASK-1/docs/chat-mobile.png)
+![Mobile chat](docs/task-1/chat-mobile.png)
 
 Tests: 32 tests cover ticket ownership, duplicate handling, escalation rules and idempotency, policy search, order scoping, the streaming loop with a fake model, the SSE endpoint, admin auth and feedback, and need no API key.
 Known limits: the email at chat start is not authentication, SQLite allows one uvicorn worker, and the pre-check escalates the most recent active ticket rather than matching on category.
@@ -88,7 +88,7 @@ This project takes the provided square talking-head clip and turns it into "Indi
 
 | 16:9 render | 9:16 render |
 | --- | --- |
-| ![16:9 motion design frame](TASK-3/work/verify/avatar-explainer-16x9-18.jpg) | ![9:16 motion design frame](TASK-3/work/verify/avatar-explainer-9x16-38.jpg) |
+| ![16:9 motion design frame](docs/task-3/avatar-explainer-16x9-18.jpg) | ![9:16 motion design frame](docs/task-3/avatar-explainer-9x16-38.jpg) |
 
 | Output | Resolution | Codec | Duration | Size |
 | --- | --- | --- | --- | --- |
@@ -111,7 +111,7 @@ A unit test checks segment ordering, non-empty text and coverage to the end of t
 
 | 16:9 late frame | 9:16 late frame |
 | --- | --- |
-| ![16:9 end card frame](TASK-3/work/verify/avatar-explainer-16x9-58.jpg) | ![9:16 end card frame](TASK-3/work/verify/avatar-explainer-9x16-74.jpg) |
+| ![16:9 end card frame](docs/task-3/avatar-explainer-16x9-58.jpg) | ![9:16 end card frame](docs/task-3/avatar-explainer-9x16-74.jpg) |
 
 Known limits: the renderer currently needs macOS because the font path is hardcoded, and the overlay is rasterized at 1 fps, so cards step rather than animate.
 
