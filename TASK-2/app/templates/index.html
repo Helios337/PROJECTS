@@ -1,0 +1,491 @@
+{% extends "base.html" %}
+
+{% block body %}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" aria-label="Alder home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M27 5C27 17.5 20 25 8 26.5C8 14 15 6.5 27 5Z" fill="currentColor"/>
+        <path d="M9.5 25C13 17 18 11.5 25.5 7.5" fill="none" stroke="#f4f0e6" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">Alder</span>
+      <span class="brand-tag">AI-native studio</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#role">The role</a>
+      <a href="#who">Who it's for</a>
+      <a href="#process">Process</a>
+    </nav>
+    <a class="btn btn-small btn-dark header-apply" href="#apply">Apply<span class="arrow" aria-hidden="true">↗</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Now hiring<span class="eyebrow-slash" aria-hidden="true">/</span>{{ role_title }}</p>
+        <h1>Find the work <span class="mark">AI changes.</span><br>Then ship the change.</h1>
+        <p class="lede">{{ company }} builds AI-native tools for the people who run the physical world. We need a builder who can sit with a warehouse manager, find the bottleneck, and put a working prototype in front of them this week.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#apply">Apply in 3 minutes<span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="btn btn-ghost" href="#role">Read the role <span aria-hidden="true">↓</span></a>
+        </div>
+        <ul class="hero-meta" aria-label="Role details">
+          <li>Remote, US or EU</li>
+          <li>Full-time</li>
+          <li>$160k - $200k + equity</li>
+        </ul>
+      </div>
+
+      <aside class="role-card" aria-label="Role at a glance">
+        <div class="role-card-top">
+          <span class="mono-label">Open role</span>
+          <span class="mono-label">01 / 01</span>
+        </div>
+        <h2>{{ role_title }}</h2>
+        <p class="role-card-copy">A hands-on builder with taste, customer sense and an unreasonable bias to ship. You will work directly with our founders and our first customers.</p>
+        <dl class="role-facts">
+          <div><dt>Location</dt><dd>Remote, US or EU</dd></div>
+          <div><dt>Type</dt><dd>Full-time</dd></div>
+          <div><dt>Compensation</dt><dd>$160k - $200k + equity</dd></div>
+          <div><dt>Start</dt><dd>As soon as you can</dd></div>
+        </dl>
+        <div class="role-card-foot">
+          <span class="avatar" aria-hidden="true">MC</span>
+          <span class="role-manager">Hiring manager<br><strong>Maya Chen</strong></span>
+          <span class="role-stamp">We reply<br>in 5 days</span>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="proof" aria-label="Alder at a glance">
+    <div class="wrap proof-grid">
+      <div class="proof-item"><span class="proof-num">14</span><span class="proof-label">people, no middle layer</span></div>
+      <div class="proof-item"><span class="proof-num">38</span><span class="proof-label">teams using the product</span></div>
+      <div class="proof-item"><span class="proof-num">9 days</span><span class="proof-label">median problem to pilot</span></div>
+      <div class="proof-item"><span class="proof-num">6</span><span class="proof-label">time zones, one team</span></div>
+    </div>
+  </section>
+
+  <section class="section" id="role">
+    <div class="wrap split">
+      <div class="section-side">
+        <span class="section-no">01</span>
+        <span class="section-label">The role</span>
+      </div>
+      <div class="section-main reveal">
+        <h2 class="display">Not a lab. Not a deck.<br><em>A shipping job.</em></h2>
+        <div class="prose-columns">
+          <p>{{ company }} makes AI-native software for teams that run the physical world. Our customers are dispatchers, clinic managers and field leads. They do not need another chatbot. They need the copy-paste, chasing and re-typing that eats 40% of their day to disappear.</p>
+          <p>This is not a research role, an evangelist role or a prompt-library role. You will sit with customers, find a workflow worth rebuilding, build the first working version yourself, and prove it in production. Then do it again.</p>
+          <p>You will be the first person whose whole job is this. That means unusual access and unusual ownership. It also means nobody will hand you a roadmap.</p>
+        </div>
+        <blockquote class="pull-quote">
+          <p>“The best AI products will not look like chat. They will look like work that finally moves.”</p>
+          <cite>Maya Chen, co-founder</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-line" id="work">
+    <div class="wrap split">
+      <div class="section-side">
+        <span class="section-no">02</span>
+        <span class="section-label">What you'll do</span>
+      </div>
+      <div class="section-main">
+        <header class="section-head reveal">
+          <h2 class="display">Five things,<br><em>over and over.</em></h2>
+          <p>The job changes every quarter. The shape of it does not.</p>
+        </header>
+        <ol class="duties">
+          <li class="reveal">
+            <span class="duty-no" aria-hidden="true">01</span>
+            <div class="duty-body">
+              <h3>Live with the problem</h3>
+              <p>Spend real days with dispatchers, clinic managers and field crews. Watch where work stalls. Leave with a problem statement, not a feature request.</p>
+            </div>
+            <span class="tag">Discovery</span>
+          </li>
+          <li class="reveal">
+            <span class="duty-no" aria-hidden="true">02</span>
+            <div class="duty-body">
+              <h3>Build the first version</h3>
+              <p>Prompts, agents, evals, interfaces, integrations. Use whatever stack gets a working prototype in front of a customer this week.</p>
+            </div>
+            <span class="tag">Build</span>
+          </li>
+          <li class="reveal">
+            <span class="duty-no" aria-hidden="true">03</span>
+            <div class="duty-body">
+              <h3>Prove it in production</h3>
+              <p>Run paid pilots. Measure hours saved, error rates, adoption and the moments people switch back to the old way. Be honest about what is not working.</p>
+            </div>
+            <span class="tag">Evidence</span>
+          </li>
+          <li class="reveal">
+            <span class="duty-no" aria-hidden="true">04</span>
+            <div class="duty-body">
+              <h3>Turn prototypes into product</h3>
+              <p>Work with engineering and design to harden what works: evals, guardrails, permissions, onboarding, the unglamorous parts that make software trustworthy.</p>
+            </div>
+            <span class="tag">Product</span>
+          </li>
+          <li class="reveal">
+            <span class="duty-no" aria-hidden="true">05</span>
+            <div class="duty-body">
+              <h3>Set the playbook</h3>
+              <p>Write down what you learn. Train the team. Help us hire the next three innovators. Represent {{ company }} with customers and in public.</p>
+            </div>
+            <span class="tag">Leverage</span>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="manifesto">
+    <div class="wrap">
+      <p class="manifesto-kicker">Why this role exists</p>
+      <p class="manifesto-quote">Most companies are adding AI to old workflows. We are rebuilding the workflow around what AI makes possible.</p>
+      <div class="manifesto-foot">
+        <p>That is a product bet, an operating bet and a hiring bet. We would rather make it with one excellent builder in the room than a committee.</p>
+        <p class="manifesto-sign">Alder, 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint" id="who">
+    <div class="wrap split">
+      <div class="section-side">
+        <span class="section-no">03</span>
+        <span class="section-label">Who it's for</span>
+      </div>
+      <div class="section-main">
+        <header class="section-head reveal">
+          <h2 class="display">Proof, not<br><em>predictions.</em></h2>
+          <p>We do not hire by title. We hire people who have already made something real and can tell us what broke.</p>
+        </header>
+        <div class="who-grid">
+          <div class="who-col reveal">
+            <h3>You'll do well here if...</h3>
+            <ul class="check-list">
+              <li>You have shipped something with AI that real people use, even if it is small. A demo is not enough; we will ask what broke.</li>
+              <li>You can hold a customer conversation without turning it into a requirements meeting.</li>
+              <li>You have taste. You notice when the model is confidently wrong, when the copy is flat, when the flow adds a step.</li>
+              <li>You are comfortable with evals, retrieval, agents, tool calls and guardrails, at least enough to know what to test.</li>
+              <li>You write clearly and decide quickly. You would rather send a rough prototype on Tuesday than a perfect memo on Friday.</li>
+              <li>You are kind in feedback and direct about the work.</li>
+            </ul>
+          </div>
+          <div class="who-col who-col-muted reveal">
+            <h3>Probably not for you if...</h3>
+            <ul class="dash-list">
+              <li>You want a defined lane, a big team and a roadmap handed to you.</li>
+              <li>You think the hard part is the prompt.</li>
+              <li>You prefer a demo that impresses to a product that holds up on a bad Tuesday.</li>
+              <li>You need an office and a full calendar to do your best work.</li>
+            </ul>
+            <div class="who-note">
+              <p><strong>No traditional resume?</strong> Fine. Send the thing you built and one paragraph on what it does.</p>
+            </div>
+          </div>
+        </div>
+        <div class="backgrounds reveal">
+          <span class="backgrounds-label">Where our people come from</span>
+          <ul>
+            <li>Engineering</li>
+            <li>Design</li>
+            <li>Operations</li>
+            <li>Product</li>
+            <li>Founding</li>
+            <li>One recovering consultant</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="details">
+    <div class="wrap split">
+      <div class="section-side">
+        <span class="section-no">04</span>
+        <span class="section-label">The deal</span>
+      </div>
+      <div class="section-main">
+        <header class="section-head reveal">
+          <h2 class="display">Small team.<br><em>Real ownership.</em></h2>
+          <p>We would rather be specific than mysterious. Here is what we can tell you today.</p>
+        </header>
+        <div class="deal-grid">
+          <div class="deal-card deal-card-dark reveal">
+            <span class="mono-label">Compensation</span>
+            <p class="deal-number">$160k - $200k</p>
+            <p class="deal-copy">US base salary, plus meaningful equity. We adjust for location and level, and we tell you the number before the final interview.</p>
+          </div>
+          <div class="deal-card reveal">
+            <span class="mono-label">Location</span>
+            <p class="deal-title">Remote, US or EU</p>
+            <p class="deal-copy">Four hours of overlap with Eastern Time. Two team weeks a year somewhere worth traveling to.</p>
+          </div>
+          <div class="deal-card reveal">
+            <span class="mono-label">Start</span>
+            <p class="deal-title">As soon as you can</p>
+            <p class="deal-copy">We will wait out a notice period. We would rather have the right person in eight weeks than the wrong person on Monday.</p>
+          </div>
+        </div>
+        <div class="benefits reveal">
+          <h3>The rest of it</h3>
+          <ul>
+            <li><span>Health</span>Medical, dental and vision covered for you, 75% for dependents in the US, local equivalents in the EU.</li>
+            <li><span>Time</span>30 days paid leave plus local public holidays, and a real expectation that you take them.</li>
+            <li><span>Learning</span>$2,000 a year, no approval theatre.</li>
+            <li><span>Setup</span>$1,500 home office budget and the laptop you actually want.</li>
+            <li><span>Family</span>12 weeks parental leave for every new parent.</li>
+            <li><span>Focus</span>No internal meetings on Wednesdays.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-tint" id="process">
+    <div class="wrap split">
+      <div class="section-side">
+        <span class="section-no">05</span>
+        <span class="section-label">The process</span>
+      </div>
+      <div class="section-main">
+        <header class="section-head reveal">
+          <h2 class="display">Four steps.<br><em>No take-home maze.</em></h2>
+          <p>We respect your time. Every stage has a purpose and a decision attached to it.</p>
+        </header>
+        <ol class="process-list">
+          <li class="reveal">
+            <span class="process-no" aria-hidden="true">01</span>
+            <div><h3>Apply</h3><p>Three minutes. No cover letter. A real person reads every application.</p></div>
+            <span class="process-time">3 min</span>
+          </li>
+          <li class="reveal">
+            <span class="process-no" aria-hidden="true">02</span>
+            <div><h3>Intro call</h3><p>Thirty minutes with Maya. Your questions matter as much as ours.</p></div>
+            <span class="process-time">30 min</span>
+          </li>
+          <li class="reveal">
+            <span class="process-no" aria-hidden="true">03</span>
+            <div><h3>Paid work sample</h3><p>Four to six hours on a real problem from our pipeline. We pay $500 and review it together.</p></div>
+            <span class="process-time">4 - 6 hrs</span>
+          </li>
+          <li class="reveal">
+            <span class="process-no" aria-hidden="true">04</span>
+            <div><h3>Team day and offer</h3><p>Meet the people you would work with. We make a decision within 48 hours.</p></div>
+            <span class="process-time">1 day</span>
+          </li>
+        </ol>
+        <p class="process-note reveal">We reply to every applicant within five working days. If we are slower than that, email <a href="mailto:{{ hiring_email }}">{{ hiring_email }}</a> and tell us.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap split">
+      <div class="section-side">
+        <span class="section-no">06</span>
+        <span class="section-label">Questions</span>
+      </div>
+      <div class="section-main">
+        <h2 class="display reveal">The things<br><em>you're wondering.</em></h2>
+        <div class="faq reveal">
+          <details>
+            <summary>Do I need to be an engineer?</summary>
+            <p>No. We care what you have shipped. The role is hands-on, so you need to be able to build a working prototype yourself with AI as a force multiplier. If you have done that as a designer, operator or product manager, apply.</p>
+          </details>
+          <details>
+            <summary>What does “AI native” actually mean here?</summary>
+            <p>It means AI is in the product and in how we work. We prototype with models, write evals, and treat prompts and agent flows as product surfaces. It does not mean we put a chatbot on everything.</p>
+          </details>
+          <details>
+            <summary>Is the work sample really paid?</summary>
+            <p>Yes. $500, capped at six hours, based on a real and anonymized problem. We do not use free labor, and you keep the work.</p>
+          </details>
+          <details>
+            <summary>Can I work from anywhere?</summary>
+            <p>We are remote-first across the US and EU, with four hours of overlap with Eastern Time. This role needs customer time, so some travel is part of it. We cover it.</p>
+          </details>
+          <details>
+            <summary>What is the team like?</summary>
+            <p>Fourteen people across six time zones. Low ego, high written culture, a bias toward shipping. You will know everyone's name by the end of week one.</p>
+          </details>
+          <details>
+            <summary>I have a non-traditional background.</summary>
+            <p>Good. Some of our best people do. Show us the work. If you are unsure whether you qualify, apply anyway and tell us why in the last field.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="apply-section" id="apply">
+    <div class="wrap apply-grid">
+      <div class="apply-copy reveal">
+        <p class="eyebrow eyebrow-light"><span class="eyebrow-dot" aria-hidden="true"></span>Apply<span class="eyebrow-slash" aria-hidden="true">/</span>Three minutes</p>
+        <h2 class="display">Don't write<br>a cover letter.<br><em>Show us what<br>you've shipped.</em></h2>
+        <p class="apply-lede">If you have a link to something working, that is worth more than a polished paragraph. Tell us what it does, who used it, and what broke.</p>
+        <ul class="apply-points">
+          <li><span aria-hidden="true">01</span>We read every application ourselves.</li>
+          <li><span aria-hidden="true">02</span>You hear back within five working days.</li>
+          <li><span aria-hidden="true">03</span>Your details stay with the hiring team.</li>
+        </ul>
+        <p class="apply-contact">Questions or need an accommodation?<br><a href="mailto:{{ hiring_email }}">{{ hiring_email }}</a></p>
+      </div>
+
+      <div class="form-card reveal">
+        <div class="form-card-head">
+          <div>
+            <span class="mono-label">Application</span>
+            <h2>Tell us about you</h2>
+          </div>
+          <span class="form-badge">AI Native Innovator</span>
+        </div>
+
+        {% if notice %}
+          <div class="alert alert-notice" role="alert">{{ notice }}</div>
+        {% endif %}
+        {% if errors %}
+          <div class="alert alert-error" role="alert">
+            <strong>Almost there.</strong> Check the highlighted fields below and send it again.
+          </div>
+        {% endif %}
+        {% if errors.get('form') %}
+          <div class="alert alert-error" role="alert">{{ errors['form'] }}</div>
+        {% endif %}
+
+        <form method="post" action="/apply" enctype="multipart/form-data" novalidate data-apply-form>
+          <input type="hidden" name="token" value="{{ token }}">
+          <div class="hp-field" aria-hidden="true">
+            <label for="gotcha">Company website</label>
+            <input type="text" id="gotcha" name="gotcha" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="name" name="name" value="{{ form.get('name', '') }}" autocomplete="name" placeholder="Ada Lovelace" required
+                {% if errors.get('name') %}aria-invalid="true" aria-describedby="name-error"{% endif %}>
+              {% if errors.get('name') %}<p class="field-error" id="name-error">{{ errors['name'] }}</p>{% endif %}
+            </div>
+            <div class="field">
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="email" name="email" value="{{ form.get('email', '') }}" autocomplete="email" inputmode="email" placeholder="ada@example.com" required
+                {% if errors.get('email') %}aria-invalid="true" aria-describedby="email-error"{% endif %}>
+              {% if errors.get('email') %}<p class="field-error" id="email-error">{{ errors['email'] }}</p>{% endif %}
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">Phone <span class="req" aria-hidden="true">*</span></label>
+              <input type="tel" id="phone" name="phone" value="{{ form.get('phone', '') }}" autocomplete="tel" inputmode="tel" placeholder="+1 415 555 0132" required
+                {% if errors.get('phone') %}aria-invalid="true" aria-describedby="phone-error"{% endif %}>
+              {% if errors.get('phone') %}<p class="field-error" id="phone-error">{{ errors['phone'] }}</p>{% endif %}
+            </div>
+            <div class="field">
+              <label for="link">LinkedIn or portfolio <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="link" name="link" value="{{ form.get('link', '') }}" autocomplete="url" inputmode="url" placeholder="linkedin.com/in/ada" required
+                {% if errors.get('link') %}aria-invalid="true" aria-describedby="link-error"{% endif %}>
+              {% if errors.get('link') %}<p class="field-error" id="link-error">{{ errors['link'] }}</p>{% endif %}
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="current_role">What do you do now? <span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="current_role" name="current_role" value="{{ form.get('current_role', '') }}" autocomplete="organization-title" placeholder="Senior product designer at a logistics company" required
+              {% if errors.get('current_role') %}aria-invalid="true" aria-describedby="current_role-error"{% endif %}>
+            {% if errors.get('current_role') %}<p class="field-error" id="current_role-error">{{ errors['current_role'] }}</p>{% endif %}
+          </div>
+
+          <div class="field">
+            <div class="label-row">
+              <label for="why_fit">Why are you a fit? <span class="req" aria-hidden="true">*</span></label>
+              <span class="char-count" data-count-for="why_fit">0 / 2,000</span>
+            </div>
+            <textarea id="why_fit" name="why_fit" rows="6" maxlength="2000" required data-minlength="30"
+              placeholder="One thing you built that proves it. Who used it? What did it replace? What broke?" aria-describedby="why_fit-hint{% if errors.get('why_fit') %} why_fit-error{% endif %}"
+              {% if errors.get('why_fit') %}aria-invalid="true"{% endif %}>{{ form.get('why_fit', '') }}</textarea>
+            <p class="field-hint" id="why_fit-hint">A few sentences is plenty. Links welcome.</p>
+            {% if errors.get('why_fit') %}<p class="field-error" id="why_fit-error">{{ errors['why_fit'] }}</p>{% endif %}
+          </div>
+
+          <div class="field">
+            <span class="field-label">Resume <span class="optional">Optional</span></span>
+            <label class="file-drop" for="resume" data-file-drop>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7 9m5-5 5 5M5 15v4h14v-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="file-copy">
+                <span class="file-title" data-file-title>Drop your resume here or browse</span>
+                <span class="file-hint">PDF, DOC or DOCX, up to 5 MB</span>
+              </span>
+              <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" data-file-input
+                {% if errors.get('resume') %}aria-invalid="true" aria-describedby="resume-error"{% endif %}>
+            </label>
+            {% if errors.get('resume') %}<p class="field-error" id="resume-error">{{ errors['resume'] }}</p>{% endif %}
+          </div>
+
+          {% if turnstile_site_key %}
+            <div class="turnstile-wrap">
+              <div class="cf-turnstile" data-sitekey="{{ turnstile_site_key }}" data-theme="light"></div>
+            </div>
+          {% endif %}
+
+          <button type="submit" class="btn btn-submit" data-submit>
+            <span data-submit-label>Send application</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </button>
+          <p class="privacy">We use this only to assess your application. No sharing, no newsletter, no ghosting. See the <a href="#privacy">privacy note</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="privacy-note" id="privacy">
+    <div class="wrap privacy-grid">
+      <h2 class="mono-label">Privacy note</h2>
+      <p>We store your application, including any resume you upload, for up to 12 months so we can consider you for this and future roles. Only the {{ company }} hiring team can see it. Ask us to delete it at any time by emailing <a href="mailto:{{ hiring_email }}">{{ hiring_email }}</a>. We do not use your data to train models and we never sell it.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-main">
+    <div class="footer-brand">
+      <a class="brand brand-light" href="/" aria-label="Alder home">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M27 5C27 17.5 20 25 8 26.5C8 14 15 6.5 27 5Z" fill="currentColor"/>
+          <path d="M9.5 25C13 17 18 11.5 25.5 7.5" fill="none" stroke="#0b1f16" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">Alder</span>
+      </a>
+      <p>AI-native software for the people who run the physical world.</p>
+    </div>
+    <nav class="footer-nav" aria-label="Footer">
+      <a href="#role">The role</a>
+      <a href="#who">Who it's for</a>
+      <a href="#process">Process</a>
+      <a href="#apply">Apply</a>
+      <a href="mailto:{{ hiring_email }}">Contact</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© {{ year }} {{ company }}, Inc. An equal opportunity employer. We hire for the work.</p>
+    <p class="footer-mono">Remote-first / US + EU</p>
+  </div>
+</footer>
+{% endblock %}
+
+{% block scripts %}
+{% if turnstile_site_key %}
+<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+{% endif %}
+{% endblock %}

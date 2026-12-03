@@ -1,0 +1,23 @@
+name = "alder-hiring-live"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "alder-db"
+database_id = "22fc45f2-0823-4f66-b646-8e322c55feb2"
+
+[[kv_namespaces]]
+binding = "RESUMES"
+id = "1b35ba013691407ab4c3c5e60409772f"
+
+[vars]
+SECRET_KEY = "change-this-demo-secret"
+ADMIN_USER = "admin"
+ADMIN_PASSWORD = "alder-demo"
+HIRING_EMAIL = "hiring@alder.example"

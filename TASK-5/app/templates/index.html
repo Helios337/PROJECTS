@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>The Desk — Livemint archive</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/desk.css">
+</head>
+<body>
+  <header class="mast">
+    <div class="mast-inner">
+      <p class="kicker">Task 5 <span class="sep">/</span> Grounded news desk</p>
+      <div class="mast-row">
+        <h1>The Desk</h1>
+        <p class="edition">
+          <span id="count">—</span> articles
+          <span class="sep">/</span>
+          <span id="span">reading the file</span>
+        </p>
+      </div>
+      <p class="deck">Livemint, clipped and cited. If it is not in the file, the answer is “I don’t know.”</p>
+      <div class="rule" aria-hidden="true"></div>
+    </div>
+  </header>
+
+  <div class="sheet">
+    <div class="desk">
+      <section class="thread" aria-label="Conversation">
+        <div class="welcome">
+          <p class="label">How this desk works</p>
+          <p>Ask about a policy, a company, or a number. Replies use only the Livemint archive on this machine, and each one points at the clip it came from. A follow-up stays on this conversation.</p>
+          <div class="chips" role="group" aria-label="Sample questions">
+            <button type="button" class="chip" data-question="What did the RBI say about the repo rate?">RBI repo rate</button>
+            <button type="button" class="chip" data-question="What's the latest on Adani Group?">Adani Group</button>
+            <button type="button" class="chip" data-question="How did India's services PMI come in?">Services PMI</button>
+            <button type="button" class="chip chip-miss" data-question="Who wrote the novel Middlemarch?">A question the file cannot answer</button>
+          </div>
+        </div>
+        <ol id="thread" aria-live="polite"></ol>
+      </section>
+      <aside class="clips" aria-label="Sources">
+        <p class="label">Clips used</p>
+        <div id="clips">
+          <p class="clips-empty">Sources for the latest answer land on this manila card.</p>
+        </div>
+      </aside>
+    </div>
+
+    <form id="ask" class="composer">
+      <div class="filters">
+        <label>From <input type="date" name="date_from" id="date_from"></label>
+        <label>To <input type="date" name="date_to" id="date_to"></label>
+        <label class="company">Company or institution
+          <input type="text" name="company" id="company" maxlength="60" placeholder="Adani, RBI, Infosys" autocomplete="off">
+        </label>
+      </div>
+      <label class="ask-label" for="question">Question</label>
+      <textarea id="question" name="question" rows="2" maxlength="500" required placeholder="Ask the archive…"></textarea>
+      <button type="submit" id="send">Ask the desk</button>
+    </form>
+  </div>
+  <p class="colophon">Personal research archive. One polite crawl of public Livemint stories. Not a Livemint product.</p>
+  <script src="/static/desk.js"></script>
+</body>
+</html>

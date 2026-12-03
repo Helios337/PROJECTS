@@ -1,0 +1,10 @@
+.DS_Store
+.playwright-mcp/
+.env
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.pytest_cache/
